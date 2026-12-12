@@ -5,7 +5,7 @@
 <a href="https://github.com/samyaroprogram"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=00D4FF&center=true&vCenter=true&width=720&lines=Turning+ideas+into+working+technology.;Engineering+software+with+purpose.;Explore.+Build.+Improve.+Repeat." alt="Typing introduction" /></a>
 
 <p>
-  <a href="https://github.com/samyaroprogram?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-Explore-00D4FF?style=for-the-badge&logo=github&logoColor=white" alt="Projects" /></a>
+  <a href="https://github.com/samyaroprogram/SAMYAR-Labs"><img src="https://img.shields.io/badge/PROJECTS-Explore-00D4FF?style=for-the-badge&logo=github&logoColor=white" alt="Projects" /></a>
   <img src="https://img.shields.io/badge/2-International%20Patent%20Registrations-7C3AED?style=for-the-badge" alt="Patent registrations" />
   <img src="https://komarev.com/ghpvc/?username=samyaroprogram&style=for-the-badge&color=102A43&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
@@ -57,6 +57,16 @@ I'm **Seyed Samyar Hosseini**, an inventor and software engineer focused on turn
 </td>
 </tr>
 </table>
+
+## `samyar_labs`  //  24 Projects
+
+A growing collection of **24 software projects** across Python, C, C++, C#, Java, Kotlin, JavaScript, TypeScript, Go, and Rust. Every project includes English and Persian documentation, setup instructions, and tests or a manual checklist.
+
+<div align="center">
+
+<a href="https://github.com/samyaroprogram/SAMYAR-Labs"><img src="https://img.shields.io/badge/Explore-SAMYAR%20LABS-00D4FF?style=for-the-badge&logo=github&logoColor=white" alt="Explore SAMYAR LABS" /></a>
+
+</div>
 
 ## `github_activity`  //  Development
 
